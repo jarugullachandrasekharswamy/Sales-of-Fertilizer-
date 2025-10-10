@@ -1,5 +1,5 @@
 
-# 🌱 Fertilizer360 – Smart Fertilizer Booking System
+# Fertilizer360 – Smart Fertilizer Booking System
 
 ![Made with React](https://img.shields.io/badge/Made%20with-React-blue?logo=react)
 ![Responsive UI](https://img.shields.io/badge/Design-Figma-purple?logo=figma)
